@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trying to be a Maker — links</title>
-<meta name="description" content="Trying to be a Maker: 3D prints, add-ons for e-ink readers and free firmware. One maker, still learning, with Claude as co-pilot.">
+<meta name="description" content="Trying to be a Maker: 3D prints for the desk and for e-readers. One maker, still learning, with Claude as co-pilot.">
 <link rel="icon" type="image/svg+xml" href="../brand/favicon.svg">
 <link rel="stylesheet" href="../brand/brand.css?v=e77d7192">
 <script src="../brand/links.js?v=770abdc5"></script>
@@ -43,7 +43,7 @@
     <img class="icon" src="../brand/icon-dark.svg" alt="Trying to be a Maker logo">
     <h1>trying to be a <b>maker</b></h1>
     <p class="tagline">Printing, breaking, trying again</p>
-    <p class="bio">Things I design and 3D print for my desk and my e-reader, plus free firmware for e-ink readers. One maker, still learning, with Claude as co-pilot.</p>
+    <p class="bio">Not a maker yet. Trying 🛠️<br>I design &amp; 3D print stuff for my desk.<br>Half of it fails. I post that too.<br>Free files on MakerWorld ↓</p>
     <span class="wip">Work in progress</span>
   </div>
 
@@ -59,12 +59,11 @@
   (function () {
     var L = window.CI_LINKS || {};
     var rows = [
+      // (2 dic 2026) per ora solo MakerWorld e donazioni: il sito del firmware è in pausa (richiesta di Roberto).
+      // Righe tolte, da rimettere quando serve: InkMaker OS (url "../"), Free wallpapers ("../wallpapers.html"),
+      // Reddit (L.reddit), Source code (L.github). Copia completa in _SALVATAGGIO/links_index_prima_del_2dic_2026.html
       { t: "3D prints",        d: "Desk organizers, stands and cases for e-readers. Free files on MakerWorld.", url: L.makerworld },
-      { t: "InkMaker OS",      d: "Free firmware for the Xteink X3. See the editions and install it.", url: "../", always: true },
-      { t: "Free wallpapers",  d: "Sleep screens for the Xteink X3, made for its four greys.", url: "../wallpapers.html", always: true },
-      { t: "Make a donation",  d: "Everything is free. A coffee pays for filament and artwork.", url: L.donate, red: true },
-      { t: "Reddit",           d: "Updates, questions and the story behind the builds.", url: L.reddit },
-      { t: "Source code",      d: "It is all open. Read it, fork it, improve it.", url: L.github }
+      { t: "Support me",       d: "Everything is free. A coffee pays for the next spool of filament.", url: L.donate, red: true }
     ];
     var list = document.getElementById("list");
     rows.forEach(function (r) {
