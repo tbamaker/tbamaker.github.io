@@ -47,13 +47,14 @@ def fliptop4(W,H,cut_front,collar_top,R,r,tb,ring=None,ring_z=None,p=P):
     ringm=None
     if ring:
         od,idd,dep=ring
-        one=one-(cyl_y(W/2,ring_z,od+0.3,D-dep,D+1,128)-cyl_y(W/2,ring_z,idd-0.3,D-dep-1,D+2,128))
-        ringm=cyl_y(W/2,ring_z,od,D-dep,D,128)-cyl_y(W/2,ring_z,idd,D-dep-1,D+1,128)
+        # incasso a disco pieno: accetta qualsiasi anello con diametro esterno <= od e qualsiasi diametro interno
+        one=one-cyl_y(W/2,ring_z,od,D-dep,D+1,128)
+        ringm=cyl_y(W/2,ring_z,54.1,D-0.8,D,128)-cyl_y(W/2,ring_z,46,D-2,D+1,128)   # anello tipico (render)
     info=dict(W=W,D=D,H=H,tf=tf,hz=hz,cut_front=cut_front,mz=mz)
     return one,mags,ringm,info
 def make(kind):
     if kind=="B":   # verticale + MagSafe
-        return fliptop4(62,90,66,74,6,3,tb=2.0,ring=(54,46,0.8),ring_z=36)
+        return fliptop4(63,90,66,74,6,3,tb=2.0,ring=(56.6,0,1.0),ring_z=36)
     else:           # orizzontale, niente MagSafe
         return fliptop4(93,62,40,47,7,3,tb=1.2)
 def split_open(one,info,ang):
