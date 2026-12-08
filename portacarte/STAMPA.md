@@ -6,7 +6,7 @@
 | `stl/portacarte_verticale_magsafe_magneti5x2_sul_fianco.stl` (o 4x2) | 90 × 13,9 × 62 mm | 29,3 cm³ | ~35 g |
 | `stl/portacarte_orizzontale_magneti5x2_sul_fianco.stl` (o 4x2) | 62 × 13,1 × 93 mm | 27,7 cm³ | ~33 g |
 
-Misure del pezzo: verticale 62 × 90 × 13,9 mm, orizzontale 93 × 62 × 13,1 mm.
+Misure del pezzo: verticale 63 × 90 × 13,9 mm, orizzontale 93 × 62 × 13,1 mm.
 
 ## Perché sul fianco (analisi sbalzi)
 | Orientamento | Sbalzi critici (>50°) a metà pezzo | Ponte max | Cerniera |
@@ -31,7 +31,7 @@ Gli unici sbalzi rimasti sono i raccordi nei primi ~2 mm sul piatto e il "tetto"
 ## Dopo la stampa
 1. Aprire il coperchio piegando la cerniera un paio di volte; rompere eventuali fili nella fessura.
 2. Magneti 5×2 (o 4×2): 2 nel coperchio, 2 nel colletto, a pressione nelle sedi (profonde 2,05 mm → restano a filo, non sporgono). Verificare la polarità **prima** della seconda coppia. Goccia di cianoacrilica opzionale.
-3. MagSafe (solo verticale): anello adesivo nell'incasso sul retro (54/46 mm, profondo 0,8 mm – adattabile in `model4.py`).
+3. MagSafe (solo verticale): incasso a disco pieno Ø56,6 × 1,0 mm sul retro. Va bene per qualsiasi anello adesivo con diametro esterno fino a 56 mm (anello Apple di riferimento ~54,1/46 mm; aftermarket 54–56 mm, spessore 0,3–1 mm). Gli anelli da 57 mm non entrano.
 
 ## Parametri (model4.py)
 Magnete `mag_d`/`mag_h`, gioco `clr` (0,4), fessura `cut_gap` (0,4), cerniera `hinge_t` (1,0), spazio carte `card_space` (6,5).
